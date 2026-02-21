@@ -1,0 +1,9 @@
+.gradle/
+local.properties
+.idea/
+*.iml
+build/
+**/build/
+
+# Binary wrapper jar excluded for platforms that reject binary diffs
+gradle/wrapper/gradle-wrapper.jar
